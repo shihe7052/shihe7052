@@ -24,6 +24,4 @@ Open to Quant and FinTech roles in Japan.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/<TODO>)
-
-<!-- TODO: replace <TODO> with the LinkedIn handle -->
+[LinkedIn](https://www.linkedin.com/in/shihe-cai)
