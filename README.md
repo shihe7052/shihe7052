@@ -1,20 +1,27 @@
-# Hi, I'm Shihe
+# Shihe Cai
 
-Quantitative researcher & developer focused on **systematic trading**, **financial data analysis**, and **risk modeling**.
+国立高雄科技大学で金融情報を学んでいる修士1年の Shihe Cai と申します。日本でのクオンツ／フィンテック職を志望しています。
 
-### Focus Areas
-- **Strategy Research & Backtesting** — Designing, validating, and stress-testing systematic equity and multi-asset strategies
-- **Risk & Portfolio Analytics** — Drawdown analysis, factor exposure, volatility modeling, and performance attribution
-- **Financial Data Pipelines** — Automated market data ingestion, cleaning, and reproducible research workflows
+## About
 
-### Technical Stack
-- **Languages:** Python, C++, SQL
-- **Data & Quant:** pandas, NumPy, SciPy, scikit-learn, Matplotlib, Jupyter
-- **Engineering:** Git, Linux/macOS, automated research & reporting workflows
+First-year M.S. student in Financial Information at National Kaohsiung University of Science and Technology (NKUST), Taiwan (JLPT N2).
 
-### Featured Projects
-> Currently curating and documenting selected quantitative research and backtesting repositories. Check back soon.
+I focus on quantitative research and financial data analysis, and I am interested in algorithmic trading.
 
----
+Open to Quant and FinTech roles in Japan.
 
-Open to opportunities in **Quantitative Research**, **Trading Systems**, and **Financial Data Analysis**.
+## Featured Project
+
+**TSMC (2330.TW) next-day price forecasting: LSTM vs GRU vs naive baseline, leak-free preprocessing, RMSE/MAE/MAPE evaluation**
+
+<!-- TODO: add link once public -->
+
+## Tech Stack
+
+- Python, pandas, NumPy, scikit-learn, TensorFlow/Keras
+- Jupyter, Git
+- C/C++ for embedded work (STM32, Arduino)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/shihe-cai)
