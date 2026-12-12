@@ -12,9 +12,9 @@ Open to Quant and FinTech roles in Japan.
 
 ## Featured Project
 
-**TSMC (2330.TW) next-day price forecasting: LSTM vs GRU vs naive baseline, leak-free preprocessing, RMSE/MAE/MAPE evaluation**
+**[Do LSTM/GRU beat a naive baseline? A leak-free next-day close forecasting study on TSMC (2330.TW)](https://github.com/shihe7052/tsmc-lstm-gru-forecast)**
 
-<!-- TODO: add link once public -->
+No meaningful edge over naive; RMSE 17.150 naive vs 17.075 LSTM vs 17.059 GRU TWD. [Repo →](https://github.com/shihe7052/tsmc-lstm-gru-forecast)
 
 ## Tech Stack
 
